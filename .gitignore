@@ -1,0 +1,11 @@
+.next
+.venv
+node_modules
+__pycache__
+.pytest_cache
+dist
+build
+*.pyc
+.env
+.env.local
+backend/exportintel.db
